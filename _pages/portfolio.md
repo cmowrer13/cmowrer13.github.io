@@ -9,6 +9,11 @@ author_profile: true
 
 ### Published and Accepted
 
+**Use of imaging to examine the roles of environmental chemicals in pregnancy and health: a scoping review**
+
+Belle Martin, **Carson Mowrer**, Andrea Chalem, Barrett M. Welch, Mandy Goldberg, Emily J. Werder, Stephanie M. Engel, Danielle R. Stevens  
+*Accepted at Current Environmental Health Reports* · December 8, 2026
+
 **[Indoor radon and incident heart failure in the Women’s Health Initiative](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856258)**
 
 Shu Chen, Cuiran Shi, Jason M. Collins, Ayesha Ekanayaka, **Carson Mowrer**, James D. Stewart, David Y. Huang, Matthew A. Allison, Charles B. Eaton, Bernhard Haring, Michael J. LaMonte, Matthew S. Nudy, Alexander P. Reiner, Gary G. Schwartz, David Z. Shou, Lesley F. Tinker, Mark R. Williamson, Richard L. Smith, Eric A. Whitsel  
@@ -31,15 +36,10 @@ Shu Chen, Cuiran Shi, Jason M. Collins, Ayesha Ekanayaka, **Carson Mowrer**, Jam
 Danielle R. Stevens, **Carson Mowrer**, Elena Sinkovskaya, Barrett M. Welch, Andrew P. Langstrom, Ann Przbylska, Antonia M. Calafat, Julianne C. Botelho, Alfred Abuhamad, George Saade, Jessie Buckley, Kelly K. Ferguson  
 *In review*
 
-**Use of imaging to examine the roles of environmental chemicals in pregnancy and health: a scoping review**
+**Gestational phthalate exposure alters fetal organ development in a prospective pregnancy cohort**
 
-Belle Martin, **Carson Mowrer**, Andrea Chalem, Barrett M. Welch, Mandy Goldberg, Emily J. Werder, Stephanie M. Engel, Danielle R. Stevens  
-*In review*
-
-**Gestational exposure to legacy and replacement phthalates and fetal organ development: findings from the HPP-3D study**
-
-Danielle R. Stevens, **Carson Mowrer**, Kaleigh Hinton, Elena Sinkovskaya, Ann Przbylska, Barrett M. Welch, Antonia M. Calafat, Julianne C. Botelho, Alfred Abuhamad, George Saade, Jessie Buckley, Kelly K. Ferguson  
-*In preparation*
+Danielle R. Stevens, **Carson Mowrer**, Kaleigh Hinton, Elena Sinkovskaya, Ann Przbylska, Antonia M. Calafat, Julianne C. Botelho, Alfred Abuhamad, George Saade, Kelly K. Ferguson  
+*Inr eview*
 
 **Persistent organic pollutants and fetal development in the NICHD Fetal 3D Study**
 
