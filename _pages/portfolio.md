@@ -55,10 +55,6 @@ Andrew Larkin, **Carson Mowrer**, Charlotte Roscoe, Stephanie T. Grady, Brendon 
 
 ## Current Projects
 
-### Endocrine-Disrupting Chemical Exposures and Fetal Organ Development
-
-These studies are the first in humans to examine the relationship between gestational exposure to endocrine-disrupting chemicals such as phthalates and fetal organ development and function. Our findings suggest these gestational exposures may contribute to subclinical structural and functional cardiac and liver adaptations.
-
 ### Persistent Organic Pollutants and Fetal Growth
 
 This project investigates associations between prenatal exposure to persistent organic pollutants (POPs) and fetal growth and development. Using detailed ultrasound measurements of fetal organ volumes, body composition, and limb dimensions, we examine how individual chemicals and complex chemical mixtures relate to patterns of fetal growth throughout pregnancy.
